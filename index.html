@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sangour.tn — Tableau de bord des Promotions</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- ======================= EN-TÊTE ======================= -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-logo">🛒</span>
+        <div>
+          <h1>Sangour <span class="accent">Promos</span></h1>
+          <p class="tagline">Toutes les promotions de sangour.tn, classées par taux de remise</p>
+        </div>
+      </div>
+      <div class="header-meta">
+        <div class="last-scan" title="Date du dernier scan du site">
+          <span class="dot" id="scanDot"></span>
+          Dernier scan : <strong id="lastScan">—</strong>
+        </div>
+        <button id="refreshBtn" class="btn-refresh" title="Recharger les données (data/products.json)">
+          ⟳ Actualiser
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================= STATISTIQUES ======================= -->
+  <section class="stats" id="stats">
+    <div class="stat-card">
+      <span class="stat-value" id="statTotal">0</span>
+      <span class="stat-label">Promotions</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-value" id="statMax">0%</span>
+      <span class="stat-label">Meilleure remise</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-value" id="statAvg">0%</span>
+      <span class="stat-label">Remise moyenne</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-value" id="statSavings">0 DT</span>
+      <span class="stat-label">Économies cumulées</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-value" id="statCats">0</span>
+      <span class="stat-label">Catégories</span>
+    </div>
+  </section>
+
+  <!-- ======================= FILTRES ======================= -->
+  <section class="filters">
+    <div class="filters-inner">
+      <div class="filter-group search-group">
+        <input type="search" id="searchInput" placeholder="🔍 Rechercher un produit…" autocomplete="off">
+      </div>
+      <div class="filter-group">
+        <label for="categorySelect">Catégorie</label>
+        <select id="categorySelect">
+          <option value="">Toutes</option>
+        </select>
+      </div>
+      <div class="filter-group price-group">
+        <label>Prix (DT)</label>
+        <div class="price-inputs">
+          <input type="number" id="priceMin" placeholder="Min" min="0" step="0.5">
+          <span>—</span>
+          <input type="number" id="priceMax" placeholder="Max" min="0" step="0.5">
+        </div>
+      </div>
+      <div class="filter-group">
+        <label for="sortSelect">Tri</label>
+        <select id="sortSelect">
+          <option value="discount-desc" selected>Remise ↓ (défaut)</option>
+          <option value="discount-asc">Remise ↑</option>
+          <option value="savings-desc">Économies ↓</option>
+          <option value="price-asc">Prix ↑</option>
+          <option value="price-desc">Prix ↓</option>
+          <option value="title-asc">Nom A→Z</option>
+        </select>
+      </div>
+      <button id="resetBtn" class="btn-reset" title="Réinitialiser les filtres">✕</button>
+    </div>
+  </section>
+
+  <!-- ======================= RÉSULTATS ======================= -->
+  <main class="main">
+    <div class="results-info">
+      <span id="resultCount">0 produit</span>
+    </div>
+    <div class="grid" id="productGrid"></div>
+    <div class="empty-state" id="emptyState" hidden>
+      <span class="empty-icon">🕵️</span>
+      <h2>Aucune promotion trouvée</h2>
+      <p>Essayez d'élargir vos critères de recherche, ou lancez un nouveau scan :<br>
+      <code>python scraper.py --resume</code></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Données issues de <a href="https://sangour.tn" target="_blank" rel="noopener">sangour.tn</a> —
+    cache local <code>data/products.json</code>. Les prix sont en dinars tunisiens (TND).</p>
+  </footer>
+
+  <!-- Carte produit (template) -->
+  <template id="cardTemplate">
+    <article class="card">
+      <a class="card-img-link" target="_blank" rel="noopener">
+        <div class="card-img-wrap">
+          <img class="card-img" loading="lazy" alt="">
+          <span class="badge-discount"></span>
+        </div>
+      </a>
+      <div class="card-body">
+        <span class="card-category"></span>
+        <h3 class="card-title">
+          <a class="card-title-link" target="_blank" rel="noopener"></a>
+        </h3>
+        <div class="card-prices">
+          <span class="price-new"></span>
+          <s class="price-old"></s>
+        </div>
+        <div class="card-savings"></div>
+      </div>
+      <a class="card-cta" target="_blank" rel="noopener">Voir sur Sangour →</a>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+/* ==========================================================================
+   Sangour Promos — Tableau de bord
+   ========================================================================== */
+:root {
+  --bg: #0f172a;
+  --bg-soft: #1e293b;
+  --card: #ffffff;
+  --text: #0f172a;
+  --text-soft: #64748b;
+  --accent: #e11d48;
+  --accent-soft: #ffe4e6;
+  --green: #059669;
+  --green-soft: #d1fae5;
+  --border: #e2e8f0;
+  --shadow: 0 4px 14px rgba(15, 23, 42, .08);
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: #f1f5f9;
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------------- En-tête ---------------- */
+.header {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #334155 100%);
+  color: #fff;
+  padding: 22px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 2px 12px rgba(0,0,0,.25);
+}
+.header-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand-logo { font-size: 2.2rem; }
+.brand h1 { font-size: 1.5rem; font-weight: 800; letter-spacing: -.5px; }
+.accent { color: #fb7185; }
+.tagline { font-size: .82rem; color: #94a3b8; }
+
+.header-meta { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.last-scan {
+  font-size: .82rem;
+  color: #cbd5e1;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255,255,255,.08);
+  padding: 8px 14px;
+  border-radius: 999px;
+}
+.last-scan strong { color: #fff; }
+.dot {
+  width: 9px; height: 9px; border-radius: 50%;
+  background: #34d399;
+  box-shadow: 0 0 8px #34d399;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse { 50% { opacity: .4; } }
+
+.btn-refresh {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: .85rem;
+  cursor: pointer;
+  transition: transform .15s, background .15s;
+}
+.btn-refresh:hover { background: #be123c; transform: scale(1.04); }
+.btn-refresh.spinning { pointer-events: none; opacity: .7; }
+
+/* ---------------- Statistiques ---------------- */
+.stats {
+  max-width: 1400px;
+  margin: -0px auto 0;
+  padding: 20px 24px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  width: 100%;
+}
+.stat-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border: 1px solid var(--border);
+}
+.stat-value { font-size: 1.45rem; font-weight: 800; color: var(--accent); }
+.stat-card:nth-child(4) .stat-value { color: var(--green); }
+.stat-label { font-size: .75rem; color: var(--text-soft); text-transform: uppercase; letter-spacing: .5px; }
+
+/* ---------------- Filtres ---------------- */
+.filters {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  width: 100%;
+}
+.filters-inner {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 14px 16px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+.filter-group { display: flex; flex-direction: column; gap: 5px; }
+.filter-group label {
+  font-size: .72rem;
+  font-weight: 600;
+  color: var(--text-soft);
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+.search-group { flex: 1 1 240px; }
+.filters input, .filters select {
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 9px 12px;
+  font-size: .9rem;
+  font-family: inherit;
+  background: #f8fafc;
+  transition: border-color .15s, box-shadow .15s;
+  width: 100%;
+}
+.filters input:focus, .filters select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+  background: #fff;
+}
+.price-inputs { display: flex; align-items: center; gap: 6px; }
+.price-inputs input { width: 90px; }
+.btn-reset {
+  border: 1.5px solid var(--border);
+  background: #f8fafc;
+  border-radius: 10px;
+  width: 40px; height: 40px;
+  cursor: pointer;
+  font-size: 1rem;
+  color: var(--text-soft);
+  transition: all .15s;
+}
+.btn-reset:hover { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+
+/* ---------------- Grille produits ---------------- */
+.main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+  width: 100%;
+  flex: 1;
+}
+.results-info {
+  font-size: .85rem;
+  color: var(--text-soft);
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 18px;
+}
+
+/* ---------------- Carte produit ---------------- */
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform .18s, box-shadow .18s;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 10px 26px rgba(15,23,42,.14); }
+
+.card-img-wrap {
+  position: relative;
+  aspect-ratio: 1;
+  background: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 12px;
+  transition: transform .25s;
+}
+.card:hover .card-img { transform: scale(1.06); }
+
+.badge-discount {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: linear-gradient(135deg, #e11d48, #f43f5e);
+  color: #fff;
+  font-weight: 800;
+  font-size: .95rem;
+  padding: 6px 11px;
+  border-radius: 999px;
+  box-shadow: 0 3px 10px rgba(225,29,72,.4);
+}
+.badge-discount.hot {
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+  animation: hotPulse 1.6s infinite;
+}
+@keyframes hotPulse { 50% { transform: scale(1.1); } }
+
+.card-body { padding: 14px 16px 10px; flex: 1; display: flex; flex-direction: column; gap: 7px; }
+.card-category {
+  font-size: .68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .6px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 3px 9px;
+  border-radius: 999px;
+  align-self: flex-start;
+}
+.card-title { font-size: .92rem; font-weight: 600; line-height: 1.35; }
+.card-title a { color: inherit; text-decoration: none; }
+.card-title a:hover { color: var(--accent); }
+
+.card-prices { display: flex; align-items: baseline; gap: 10px; margin-top: auto; }
+.price-new { font-size: 1.25rem; font-weight: 800; color: var(--text); }
+.price-old { font-size: .9rem; color: var(--text-soft); }
+
+.card-savings {
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--green);
+  background: var(--green-soft);
+  padding: 4px 10px;
+  border-radius: 8px;
+  align-self: flex-start;
+}
+
+.card-cta {
+  display: block;
+  text-align: center;
+  padding: 11px;
+  background: #f8fafc;
+  border-top: 1px solid var(--border);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: .85rem;
+  text-decoration: none;
+  transition: background .15s, color .15s;
+}
+.card-cta:hover { background: var(--accent); color: #fff; }
+
+/* ---------------- État vide / pied ---------------- */
+.empty-state { text-align: center; padding: 70px 20px; color: var(--text-soft); }
+.empty-icon { font-size: 3rem; display: block; margin-bottom: 12px; }
+.empty-state h2 { color: var(--text); margin-bottom: 8px; }
+.empty-state code, .footer code {
+  background: #e2e8f0; padding: 2px 7px; border-radius: 6px; font-size: .85em;
+}
+
+.footer {
+  text-align: center;
+  padding: 22px;
+  font-size: .8rem;
+  color: var(--text-soft);
+  border-top: 1px solid var(--border);
+  background: #fff;
+}
+.footer a { color: var(--accent); }
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 640px) {
+  .grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+  .brand h1 { font-size: 1.2rem; }
+  .stat-value { font-size: 1.15rem; }
+}
