@@ -1,7 +1,7 @@
 {
-  "last_scan": "12/08/2026 11:36:57",
-  "last_scan_iso": "2026-08-12T11:36:57.422149+01:00",
-  "total_products": 1676,
+  "last_scan": "27/08/2026 11:06:51",
+  "last_scan_iso": "2026-08-27T11:06:51.211105+01:00",
+  "total_products": 1647,
   "categories": [
     "Accessoires Jardin",
     "Accessoires Salle De Bain",
@@ -9,7 +9,6 @@
     "Aluminium Etirable Et Papiers Cuisson",
     "Appareils",
     "Appareils Puericulture",
-    "Apres Rasage",
     "Apres Shampoing",
     "Art De La Table",
     "Assouplissant",
@@ -157,26 +156,6 @@
       "url": "https://sangour.tn/product/tramontina-fourchettes-polywood-6p/"
     },
     {
-      "title": "L OREAL FOND DE TEINT LIQUIDE ACCORD PARFAIT SERUM N3-4 LIGHT MEDIUM",
-      "category": "Fond De Teint Liquide Compact",
-      "old_price": 74.98,
-      "new_price": 24.98,
-      "discount_pct": 66.7,
-      "savings": 50.0,
-      "image": "https://sangour.tn/wp-content/uploads/2025/10/L-OREAL-FOND-DE-TEINT-LIQUIDE-ACCORD-PARFAIT-SERUM-N3-4-LIGHT-MEDIUM-600x600.png",
-      "url": "https://sangour.tn/product/l-oreal-fond-de-teint-liquide-accord-parfait-serum-n3-4-light-medium/"
-    },
-    {
-      "title": "L OREAL FOND DE TEINT POUDRE INFAILLIBLE N120 VANILLE",
-      "category": "Fond De Teint Liquide Compact",
-      "old_price": 79.98,
-      "new_price": 26.98,
-      "discount_pct": 66.3,
-      "savings": 53.0,
-      "image": "https://sangour.tn/wp-content/uploads/2025/10/L-OREAL-FOND-DE-TEINT-POUDRE-INFAILLIBLE-N120-VANILLE-600x600.png",
-      "url": "https://sangour.tn/product/l-oreal-fond-de-teint-poudre-infaillible-n120-vanille/"
-    },
-    {
       "title": "L OREAL FOND DE TEINT POUDRE INFAILLIBLE N130 BEIGE",
       "category": "Fond De Teint Liquide Compact",
       "old_price": 79.98,
@@ -185,16 +164,6 @@
       "savings": 53.0,
       "image": "https://sangour.tn/wp-content/uploads/2025/10/L-OREAL-FOND-DE-TEINT-POUDRE-INFAILLIBLE-N130-BEIGE-600x600.png",
       "url": "https://sangour.tn/product/l-oreal-fond-de-teint-poudre-infaillible-n130-beige/"
-    },
-    {
-      "title": "L OREAL FOND DE TEINT POUDRE ACCORD PARFAIT N2N NEUTRE",
-      "category": "Fond De Teint Liquide Compact",
-      "old_price": 63.98,
-      "new_price": 22.98,
-      "discount_pct": 64.1,
-      "savings": 41.0,
-      "image": "https://sangour.tn/wp-content/uploads/2025/10/L-OREAL-FOND-DE-TEINT-POUDRE-ACCORD-PARFAIT-N2N-NEUTRE-600x600.png",
-      "url": "https://sangour.tn/product/l-oreal-fond-de-teint-poudre-accord-parfait-n2n-neutre/"
     },
     {
       "title": "L OREAL FOND DE TEINT POUDRE ACCORD PARFAIT N3R/3C ROSE",
@@ -207,7 +176,7 @@
       "url": "https://sangour.tn/product/l-oreal-fond-de-teint-poudre-accord-parfait-n3r-3c-rose/"
     },
     {
-      "title": "L OREAL EYEBROW PENCIL MICRO TATOUAGE N5.0 LIGHT BRUNETTE",
+      "title": "L OREAL EYEBROW PENCIL MICRO TATOUAGE N105 LIGHT BRUNETTE",
       "category": "Sourcils",
       "old_price": 52.98,
       "new_price": 19.98,
@@ -447,6 +416,26 @@
       "url": "https://sangour.tn/product/bellezza-shampoing-enfant-pomme-et-poire-200ml/"
     },
     {
+      "title": "PACK INSIGHT SHAMPOING 900ML +LOTION 100ML FORTIFIANT GRATUIT",
+      "category": "Shampoing Specifique",
+      "old_price": 79.56,
+      "new_price": 40.98,
+      "discount_pct": 48.5,
+      "savings": 38.58,
+      "image": "https://sangour.tn/wp-content/uploads/2026/08/PACK-INSIGHT-SHAMPOING-900ML-LOTION-100ML-FORTIFIANT-GRATUIT-600x600.png",
+      "url": "https://sangour.tn/product/pack-insight-shampoing-900ml-lotion-100ml-fortifiant-gratuit/"
+    },
+    {
+      "title": "PACK INSIGHT SHAMPOING 900ML +LOTION 100ML PURIFIANT GRATUIT",
+      "category": "Shampoing Specifique",
+      "old_price": 79.56,
+      "new_price": 40.98,
+      "discount_pct": 48.5,
+      "savings": 38.58,
+      "image": "https://sangour.tn/wp-content/uploads/2026/08/PACK-INSIGHT-SHAMPOING-900ML-LOTION-100ML-PURIFIANT-GRATUIT-600x600.png",
+      "url": "https://sangour.tn/product/pack-insight-shampoing-900ml-lotion-100ml-purifiant-gratuit/"
+    },
+    {
       "title": "TRAMONTINA SET 3 CUILLERES A CAFEE DYNAMIC",
       "category": "Outils Ustensiles Et Couverts",
       "old_price": 13.98,
@@ -637,14 +626,14 @@
       "url": "https://sangour.tn/product/geor-louche-ref1374/"
     },
     {
-      "title": "HOGAR EGOUTTOIR POUR EPONGE GRIS",
-      "category": "Utilitaires Cuisine",
-      "old_price": 5.88,
-      "new_price": 3.48,
-      "discount_pct": 40.8,
-      "savings": 2.4,
-      "image": "https://sangour.tn/wp-content/uploads/2022/02/HOGAR-EGOUTTOIR-POUR-EPONGE-600x600.png",
-      "url": "https://sangour.tn/product/hogar-egouttoir-pour-eponge-2/"
+      "title": "PACK INSIGHT SHAMPOING 900ML REEQUILIBRANT +CREME EXFOLIANTE 180ML GRATUITE",
+      "category": "Shampoing Specifique",
+      "old_price": 68.96,
+      "new_price": 40.98,
+      "discount_pct": 40.6,
+      "savings": 27.98,
+      "image": "https://sangour.tn/wp-content/uploads/2026/08/PACK-INSIGHT-SHAMPOING-900ML-REEQUILIBRANT-CREME-EXFOLIANTE-180ML-GRATUITE-600x600.png",
+      "url": "https://sangour.tn/product/pack-insight-shampoing-900ml-reequilibrant-creme-exfoliante-180ml-gratuite/"
     },
     {
       "title": "BALAI SUPER GIULIA",
@@ -837,16 +826,6 @@
       "url": "https://sangour.tn/product/primanova-porte-serviette-double-barres/"
     },
     {
-      "title": "BAMA PORTE BROSSE A DENTS",
-      "category": "Utilitaires Salle De Bain",
-      "old_price": 19.48,
-      "new_price": 12.48,
-      "discount_pct": 35.9,
-      "savings": 7.0,
-      "image": "https://sangour.tn/wp-content/uploads/2021/06/BAMA-VERRE-PORTE-BROSSE-A-DENT-OPAQUE-BLANC-600x600.png",
-      "url": "https://sangour.tn/product/bama-verre-porte-brosse-a-dent-opaque-blanc/"
-    },
-    {
       "title": "TITANIA ELASTIQUES ANTIGLISSE REF7892G 3P",
       "category": "Bandeaux Chouchous Barettes Pinces",
       "old_price": 8.48,
@@ -1017,6 +996,16 @@
       "url": "https://sangour.tn/product/pack-kiss-faux-ongles-2pcs-faux-ongles-pied-gratuit/"
     },
     {
+      "title": "PACK INSIGHT CREME 250ML +LAIT 250ML ELASTI CURL +MASQUE LEAVE IN GRATUIT",
+      "category": "Soins Et Defrisage",
+      "old_price": 91.98,
+      "new_price": 61.98,
+      "discount_pct": 32.6,
+      "savings": 30.0,
+      "image": "https://sangour.tn/wp-content/uploads/2026/08/PACK-INSIGHT-CREME-250ML-LAIT-250ML-ELASTI-CURL-MASQUE-LEAVE-IN-GRATUIT-600x600.png",
+      "url": "https://sangour.tn/product/pack-insight-creme-250ml-lait-250ml-elasti-curl-masque-leave-in-gratuit/"
+    },
+    {
       "title": "K REINE HUILE BRONZANTE SECHE CORPS 150ML SPF10",
       "category": "Ecran Solaire Et Huile De Branzage",
       "old_price": 29.5,
@@ -1135,6 +1124,16 @@
       "savings": 2.1,
       "image": "https://sangour.tn/wp-content/uploads/2021/06/TRAMONTINA-CUILLERES-NOIR-A-CAFFE-COR-ET-COR-2P-600x600.png",
       "url": "https://sangour.tn/product/tramontina-cuilleres-noir-a-caffe-cor-et-cor-2p/"
+    },
+    {
+      "title": "TITANIA PINCEAU A POUDRE REF 2913",
+      "category": "Pinceaux Applicateurs",
+      "old_price": 29.98,
+      "new_price": 20.98,
+      "discount_pct": 30.0,
+      "savings": 9.0,
+      "image": "https://sangour.tn/wp-content/uploads/2021/06/4008576373432-600x600.png",
+      "url": "https://sangour.tn/product/titania-pinceau-a-poudre-ref-2913/"
     },
     {
       "title": "PRIVE EAU DE TOILETTE FAME 95ML",
@@ -2207,16 +2206,6 @@
       "url": "https://sangour.tn/product/tristar-fer-a-boucler-sans-fil-rechargeable/"
     },
     {
-      "title": "TRAMONTINA SET 5 COUTEAUX ET SUPPORT POLYWOOD",
-      "category": "Outils Ustensiles Et Couverts",
-      "old_price": 249.98,
-      "new_price": 186.48,
-      "discount_pct": 25.4,
-      "savings": 63.5,
-      "image": "https://sangour.tn/wp-content/uploads/2023/06/TRAMONTINA-SET-6-COUTEAUX-ET-SUPPORT-POLYWOOD-600x600.png",
-      "url": "https://sangour.tn/product/tramontina-set-6-couteaux-et-support-polywood/"
-    },
-    {
       "title": "WINOX CASSEROLE 18CM GRANITE GREY",
       "category": "Poele Marmite Cocotte Et Moule",
       "old_price": 31.48,
@@ -2917,6 +2906,16 @@
       "url": "https://sangour.tn/product/isabelle-dupont-gloss-satin-matte-n50-watermelon/"
     },
     {
+      "title": "SOLYSS PACK SO CURLY 4PCS +SERVIETTE +TROUSSE",
+      "category": "Soins Et Defrisage",
+      "old_price": 62.0,
+      "new_price": 48.0,
+      "discount_pct": 22.6,
+      "savings": 14.0,
+      "image": "https://sangour.tn/wp-content/uploads/2026/05/SOLYSS-PACK-SO-CURLY-4PCS-SERVIETTE-TROUSSE-600x600.png",
+      "url": "https://sangour.tn/product/solyss-pack-so-curly-4pcs-serviette-trousse/"
+    },
+    {
       "title": "WINOX COUSCOUSSIER 5L GRANITE",
       "category": "Poele Marmite Cocotte Et Moule",
       "old_price": 155.0,
@@ -3047,16 +3046,6 @@
       "url": "https://sangour.tn/product/bellaoggi-gloss-mat-affair-12h-n01/"
     },
     {
-      "title": "BELLAOGGI GLOSS MAT AFFAIR 12H N02",
-      "category": "Gloss",
-      "old_price": 26.98,
-      "new_price": 20.98,
-      "discount_pct": 22.2,
-      "savings": 6.0,
-      "image": "https://sangour.tn/wp-content/uploads/2025/03/BELLAOGGI-GLOSS-MAT-AFFAIR-12H-N02-600x600.png",
-      "url": "https://sangour.tn/product/bellaoggi-gloss-mat-affair-12h-n02/"
-    },
-    {
       "title": "BELLAOGGI GLOSS MAT AFFAIR 12H N04",
       "category": "Gloss",
       "old_price": 26.98,
@@ -3077,16 +3066,6 @@
       "url": "https://sangour.tn/product/bellaoggi-gloss-mat-affair-12h-n05/"
     },
     {
-      "title": "BELLAOGGI GLOSS MAT AFFAIR 12H N07",
-      "category": "Gloss",
-      "old_price": 26.98,
-      "new_price": 20.98,
-      "discount_pct": 22.2,
-      "savings": 6.0,
-      "image": "https://sangour.tn/wp-content/uploads/2024/07/BELLAOGGI-GLOSS-MAT-AFFAIR-12H-N07-600x600.png",
-      "url": "https://sangour.tn/product/bellaoggi-gloss-mat-affair-12h-n07/"
-    },
-    {
       "title": "BELLAOGGI GLOSS MAT AFFAIR 12H N08",
       "category": "Gloss",
       "old_price": 26.98,
@@ -3105,16 +3084,6 @@
       "savings": 6.0,
       "image": "https://sangour.tn/wp-content/uploads/2024/07/BELLAOGGI-GLOSS-MAT-AFFAIR-12H-N09-600x600.png",
       "url": "https://sangour.tn/product/bellaoggi-gloss-mat-affair-12h-n09/"
-    },
-    {
-      "title": "BELLAOGGI GLOSS MAT AFFAIR 12H N10",
-      "category": "Gloss",
-      "old_price": 26.98,
-      "new_price": 20.98,
-      "discount_pct": 22.2,
-      "savings": 6.0,
-      "image": "https://sangour.tn/wp-content/uploads/2024/07/BELLAOGGI-GLOSS-MAT-AFFAIR-12H-N10-600x600.png",
-      "url": "https://sangour.tn/product/bellaoggi-gloss-mat-affair-12h-n10/"
     },
     {
       "title": "BELLAOGGI GLOSS MAT AFFAIR 12H N11",
@@ -3165,6 +3134,36 @@
       "savings": 70.0,
       "image": "https://sangour.tn/wp-content/uploads/2024/04/TRISTAR-ROBOT-MULTIFONCTION-600W-600x600.png",
       "url": "https://sangour.tn/product/tristar-robot-multifonction-600w/"
+    },
+    {
+      "title": "BELLAOGGI GLOSS MAT AFFAIR 12H N02",
+      "category": "Gloss",
+      "old_price": 26.88,
+      "new_price": 20.98,
+      "discount_pct": 21.9,
+      "savings": 5.9,
+      "image": "https://sangour.tn/wp-content/uploads/2025/03/BELLAOGGI-GLOSS-MAT-AFFAIR-12H-N02-600x600.png",
+      "url": "https://sangour.tn/product/bellaoggi-gloss-mat-affair-12h-n02/"
+    },
+    {
+      "title": "BELLAOGGI GLOSS MAT AFFAIR 12H N07",
+      "category": "Gloss",
+      "old_price": 26.88,
+      "new_price": 20.98,
+      "discount_pct": 21.9,
+      "savings": 5.9,
+      "image": "https://sangour.tn/wp-content/uploads/2024/07/BELLAOGGI-GLOSS-MAT-AFFAIR-12H-N07-600x600.png",
+      "url": "https://sangour.tn/product/bellaoggi-gloss-mat-affair-12h-n07/"
+    },
+    {
+      "title": "BELLAOGGI GLOSS MAT AFFAIR 12H N10",
+      "category": "Gloss",
+      "old_price": 26.88,
+      "new_price": 20.98,
+      "discount_pct": 21.9,
+      "savings": 5.9,
+      "image": "https://sangour.tn/wp-content/uploads/2024/07/BELLAOGGI-GLOSS-MAT-AFFAIR-12H-N10-600x600.png",
+      "url": "https://sangour.tn/product/bellaoggi-gloss-mat-affair-12h-n10/"
     },
     {
       "title": "INEBRYA BLONDESSE BOUCLIER PROTECTEUR 50ML",
@@ -3627,16 +3626,6 @@
       "url": "https://sangour.tn/product/pack-champs-fleuris-shampoing-gel-coiffant-men-gel-douche-men-gratuit/"
     },
     {
-      "title": "QUIZ MAGIC LIPSTICK N103",
-      "category": "Rouge A Levres",
-      "old_price": 11.28,
-      "new_price": 8.98,
-      "discount_pct": 20.4,
-      "savings": 2.3,
-      "image": "https://sangour.tn/wp-content/uploads/2024/06/QUIZ-MAGIC-LIPSTICK-N103-600x600.png",
-      "url": "https://sangour.tn/product/quiz-magic-lipstick-n103-2/"
-    },
-    {
       "title": "QUIZ MAGIC LIPSTICK N105 BLEU",
       "category": "Rouge A Levres",
       "old_price": 11.28,
@@ -3645,16 +3634,6 @@
       "savings": 2.3,
       "image": "https://sangour.tn/wp-content/uploads/2024/06/QUIZ-MAGIC-LIPSTICK-N105-BLEU-600x600.png",
       "url": "https://sangour.tn/product/quiz-magic-lipstick-n105-bleu/"
-    },
-    {
-      "title": "DEBADA TROUSSE SEDUCTION GOURMANDE 4PCS",
-      "category": "Loofah Eponge Et Fleur De Douche",
-      "old_price": 53.98,
-      "new_price": 43.0,
-      "discount_pct": 20.3,
-      "savings": 10.98,
-      "image": "https://sangour.tn/wp-content/uploads/2026/06/DEBADA-TROUSSE-SEDUCTION-GOURMANDE-4PCS-2-600x600.png",
-      "url": "https://sangour.tn/product/debada-trousse-seduction-gourmande-4pcs/"
     },
     {
       "title": "NIVEA SUN LAIT SOLAIRE PROTEGE ET HYDRATE SPF50+ 200ML",
@@ -3775,16 +3754,6 @@
       "savings": 1.5,
       "image": "https://sangour.tn/wp-content/uploads/2021/06/FATALEXPERT-BARRIERE-INSECTES-PUCE-PUNAISES-500ML-600x600.png",
       "url": "https://sangour.tn/product/fatalexpert-barriere-insectes-puce-punaises-500ml/"
-    },
-    {
-      "title": "FATALEXPERT BARRIERE INSECTES ACARIEN 500ML",
-      "category": "Insecticide",
-      "old_price": 7.48,
-      "new_price": 5.98,
-      "discount_pct": 20.1,
-      "savings": 1.5,
-      "image": "https://sangour.tn/wp-content/uploads/2021/06/FATALEXPERT-BARRIERE-INSECTES-ACARIEN-500ML-600x600.png",
-      "url": "https://sangour.tn/product/fatalexpert-barriere-insectes-acarien-500ml/"
     },
     {
       "title": "FATALEXPERT BARRIERE INSECTES FOURMIS 500ML",
@@ -3937,6 +3906,16 @@
       "url": "https://sangour.tn/product/inebrya-apres-shampoing-et-masque-2en1-1l-up-to-you-liss/"
     },
     {
+      "title": "INEBRYA SHAMPOING 300ML UP TO YOU CURL",
+      "category": "Shampoing Specifique",
+      "old_price": 17.48,
+      "new_price": 13.98,
+      "discount_pct": 20.0,
+      "savings": 3.5,
+      "image": "https://sangour.tn/wp-content/uploads/2025/07/INEBRYA-SHAMPOING-300ML-UP-TO-YOU-CURL-600x600.png",
+      "url": "https://sangour.tn/product/inebrya-shampoing-300ml-up-to-you-curl/"
+    },
+    {
       "title": "TITANIA EPONGE DE BAIN AVEC MANCHE REF9110",
       "category": "Loofah Eponge Et Fleur De Douche",
       "old_price": 24.98,
@@ -3955,16 +3934,6 @@
       "savings": 5.0,
       "image": "https://sangour.tn/wp-content/uploads/2024/10/LENOR-ASSOUPLISSANT-1.176L-BALANCE-FLEUR-DE-CERISIER-600x600.png",
       "url": "https://sangour.tn/product/lenor-assouplissant-1-176l-balance-fleur-de-cerisier/"
-    },
-    {
-      "title": "LENOR ASSOUPLISSANT 1.176L FRESH ENVOLEE D AIR",
-      "category": "Assouplissant",
-      "old_price": 24.98,
-      "new_price": 19.98,
-      "discount_pct": 20.0,
-      "savings": 5.0,
-      "image": "https://sangour.tn/wp-content/uploads/2024/10/LENOR-ASSOUPLISSANT-1.176L-FRESH-ENVOLEE-D-AIR-600x600.png",
-      "url": "https://sangour.tn/product/lenor-assouplissant-1-176l-fresh-envolee-d-air/"
     },
     {
       "title": "LENOR ASSOUPLISSANT 1.176L JOY AMBRE ET ORCHIDEE",
@@ -4175,6 +4144,16 @@
       "savings": 45.0,
       "image": "https://sangour.tn/wp-content/uploads/2024/04/TRISTAR-EMULSIONNEUR-DE-LAIT-CHAUD-ET-FROID-INOX-500W-600x600.png",
       "url": "https://sangour.tn/product/tristar-emulsionneur-de-lait-chaud-et-froid-inox-500w/"
+    },
+    {
+      "title": "TRISTAR MACHINE A PAIN 550W",
+      "category": "Air Fryer",
+      "old_price": 560.0,
+      "new_price": 450.0,
+      "discount_pct": 19.6,
+      "savings": 110.0,
+      "image": "https://sangour.tn/wp-content/uploads/2025/11/TRISTAR-MACHINE-A-PAIN-550W-600x600.png",
+      "url": "https://sangour.tn/product/tristar-machine-a-pain-550w/"
     },
     {
       "title": "TITANIA ELASTIQUES ANTIGLISSE 8P",
@@ -4425,16 +4404,6 @@
       "savings": 3.0,
       "image": "https://sangour.tn/wp-content/uploads/2023/09/INEBRYA-BLONDESSE-SHAMPOING-300ML-BLONDE-MIRACLE-600x600.png",
       "url": "https://sangour.tn/product/inebrya-blondesse-shampoing-300ml-blonde-miracle/"
-    },
-    {
-      "title": "INEBRYA ICE CREAM APRES SHAMPOING 300ML DRY-T",
-      "category": "Apres Shampoing",
-      "old_price": 15.98,
-      "new_price": 12.98,
-      "discount_pct": 18.8,
-      "savings": 3.0,
-      "image": "https://sangour.tn/wp-content/uploads/2023/09/INEBRYA-ICE-CREAM-APRES-SHAMPOING-300ML-DRY-T-600x600.png",
-      "url": "https://sangour.tn/product/inebrya-ice-cream-apres-shampoing-300ml-dry-t/"
     },
     {
       "title": "TITANIA CLIPS ETOILES 8P+2RUBANS FLEUR",
@@ -4957,16 +4926,6 @@
       "url": "https://sangour.tn/product/sbrigo-eponge-metallique-137-s-2pcs/"
     },
     {
-      "title": "BOX DE RANGEMENT 9L",
-      "category": "Rangement",
-      "old_price": 10.98,
-      "new_price": 9.0,
-      "discount_pct": 18.0,
-      "savings": 1.98,
-      "image": "https://sangour.tn/wp-content/uploads/2025/09/BOX-DE-RANGEMENT-9L-600x600.png",
-      "url": "https://sangour.tn/product/box-de-rangement-9l/"
-    },
-    {
       "title": "REMINGTON LISSEUR PRO LUXE YOU S9880",
       "category": "Lisseurs Et Fer A Boucler",
       "old_price": 560.0,
@@ -5125,16 +5084,6 @@
       "savings": 3.0,
       "image": "https://sangour.tn/wp-content/uploads/2025/06/BIO-LUXE-APRES-SHAMPOING-500ML-HUILE-D-ARGAN-1-600x600.png",
       "url": "https://sangour.tn/product/bio-luxe-apres-shampoing-500ml-huile-d-argan/"
-    },
-    {
-      "title": "BIO LUXE SHAMPOING 500ML ALOE VERA",
-      "category": "Shampoing",
-      "old_price": 16.98,
-      "new_price": 13.98,
-      "discount_pct": 17.7,
-      "savings": 3.0,
-      "image": "https://sangour.tn/wp-content/uploads/2025/06/BIO-LUXE-SHAMPOING-500ML-ALOE-VERA-1-600x600.png",
-      "url": "https://sangour.tn/product/bio-luxe-shampoing-500ml-aloe-vera/"
     },
     {
       "title": "INEBRYA MASQUE 1L GREY LOSOPHY",
@@ -5325,16 +5274,6 @@
       "savings": 11.0,
       "image": "https://sangour.tn/wp-content/uploads/2026/05/SOLYSS-PACK-PROTEINE-4PCS-SERVIETTE-TROUSSE-600x600.png",
       "url": "https://sangour.tn/product/solyss-pack-proteine-4pcs-serviette-trousse/"
-    },
-    {
-      "title": "PACK ALFAPARF YELLOW CURLS",
-      "category": "Soins Et Defrisage",
-      "old_price": 118.9,
-      "new_price": 98.98,
-      "discount_pct": 16.8,
-      "savings": 19.92,
-      "image": "https://sangour.tn/wp-content/uploads/2026/03/PACK-ALFAPARF-YELLOW-CURLS-600x600.png",
-      "url": "https://sangour.tn/product/pack-alfaparf-yellow-curls/"
     },
     {
       "title": "TRISTAR GRILL A RACLETTE RA-2723 1400W",
@@ -5767,16 +5706,6 @@
       "url": "https://sangour.tn/product/wahl-pack-tondeuse-hair-cutting-deluxe/"
     },
     {
-      "title": "PACK ALFAPARF YELLOW CURLS",
-      "category": "Shampoing Specifique",
-      "old_price": 136.4,
-      "new_price": 113.98,
-      "discount_pct": 16.4,
-      "savings": 22.42,
-      "image": "https://sangour.tn/wp-content/uploads/2026/03/PACK-ALFAPARF-YELLOW-CURLS-2-600x600.png",
-      "url": "https://sangour.tn/product/pack-alfaparf-yellow-curls-2/"
-    },
-    {
       "title": "SOLYSS PACK COLLAVIAR 3PCS +SERVIETTE +TROUSSE",
       "category": "Shampoing Specifique",
       "old_price": 55.0,
@@ -5845,16 +5774,6 @@
       "savings": 6.0,
       "image": "https://sangour.tn/wp-content/uploads/2024/09/REVOLUTION-CONCEALER-EYE-BRIGHT-WARM-TAN-600x600.png",
       "url": "https://sangour.tn/product/revolution-concealer-eye-bright-warm-tan/"
-    },
-    {
-      "title": "NEUTROGENA LAIT DE CORPS 250ML NOURISSANT RAFERMISSANT",
-      "category": "Lait De Corps",
-      "old_price": 20.98,
-      "new_price": 17.58,
-      "discount_pct": 16.2,
-      "savings": 3.4,
-      "image": "https://sangour.tn/wp-content/uploads/2023/01/NEUTROGENA-LAIT-DE-CORPS-250ML-NOURISSANT-RAFERMISSANT-1-600x600.png",
-      "url": "https://sangour.tn/product/neutrogena-lait-de-corps-250ml-nourissant-rafermissant/"
     },
     {
       "title": "TAMPON A RECURER SBRIGO BLANC 3PCS",
@@ -6167,6 +6086,16 @@
       "url": "https://sangour.tn/product/techwood-presse-agrumes-rouge-20w/"
     },
     {
+      "title": "BELLAOGGI CRAYON  EYE MATIC PRECISE N03",
+      "category": "Crayon Eyeliner",
+      "old_price": 18.98,
+      "new_price": 15.98,
+      "discount_pct": 15.8,
+      "savings": 3.0,
+      "image": "https://sangour.tn/wp-content/uploads/2023/09/BELLAOGGI-CRAYON-EYE-MATIC-PRECISE-N03-600x600.png",
+      "url": "https://sangour.tn/product/bellaoggi-crayon-eye-matic-precise-n03/"
+    },
+    {
       "title": "BELLAOGGI CRAYON EYE MATIC PRECISE N04",
       "category": "Crayon Eyeliner",
       "old_price": 18.98,
@@ -6265,16 +6194,6 @@
       "savings": 2.42,
       "image": "https://sangour.tn/wp-content/uploads/2025/06/TITANIA-BROSSE-DE-VISAGE-13.5CM-600x600.png",
       "url": "https://sangour.tn/product/titania-brosse-de-visage-13-5cm/"
-    },
-    {
-      "title": "GILLETTE LAMES FUSION5 4PCS",
-      "category": "Rasoirs Lames Et Blaireaux",
-      "old_price": 60.98,
-      "new_price": 51.38,
-      "discount_pct": 15.7,
-      "savings": 9.6,
-      "image": "https://sangour.tn/wp-content/uploads/2022/04/GILLETTE-LAMES-FUSION5-4PCS-600x600.png",
-      "url": "https://sangour.tn/product/gillette-lames-fusion5-4pcs-2/"
     },
     {
       "title": "REMINGTON FER A BOUCLER PRO TIGHT CURL 10MM CI6X10",
@@ -6427,16 +6346,6 @@
       "url": "https://sangour.tn/product/dove-savon-liquide-500ml-invigorating-ritual/"
     },
     {
-      "title": "DOVE SAVON LIQUIDE 500ML RESTORING RITUAL",
-      "category": "Savon Liquide",
-      "old_price": 9.68,
-      "new_price": 8.18,
-      "discount_pct": 15.5,
-      "savings": 1.5,
-      "image": "https://sangour.tn/wp-content/uploads/2024/11/DOVE-SAVON-LIQUIDE-500ML-RESTORING-RITUAL-600x600.png",
-      "url": "https://sangour.tn/product/dove-savon-liquide-500ml-restoring-ritual/"
-    },
-    {
       "title": "AZAL FARD A JOUES LIQUIDE SANREMO",
       "category": "Fard A Joue Blush",
       "old_price": 12.98,
@@ -6535,16 +6444,6 @@
       "savings": 2.0,
       "image": "https://sangour.tn/wp-content/uploads/2025/07/YELLOW-TEINTURE-N4-CHATAIN-MOYEN-600x600.png",
       "url": "https://sangour.tn/product/yellow-teinture-n4-chatain-moyen/"
-    },
-    {
-      "title": "YELLOW TEINTURE N5 CHATAIN CLAIR",
-      "category": "Teintures",
-      "old_price": 12.98,
-      "new_price": 10.98,
-      "discount_pct": 15.4,
-      "savings": 2.0,
-      "image": "https://sangour.tn/wp-content/uploads/2025/10/YELLOW-TEINTURE-N5-CHATAIN-CLAIR-600x600.png",
-      "url": "https://sangour.tn/product/yellow-teinture-n5-chatain-clair/"
     },
     {
       "title": "YELLOW TEINTURE N5 COOL CHATAIN CLAIR FROID",
@@ -7147,6 +7046,16 @@
       "url": "https://sangour.tn/product/bama-tapis-antiderapant-en-caoutchouc-blanc-6142cm/"
     },
     {
+      "title": "TECHWOOD PRESSE AGRUMES 1L 40W",
+      "category": "Cafe Et Petit Dejeuner",
+      "old_price": 80.0,
+      "new_price": 68.0,
+      "discount_pct": 15.0,
+      "savings": 12.0,
+      "image": "https://sangour.tn/wp-content/uploads/2025/11/TECHWOOD-PRESSE-AGRUMES-1L-40W-600x600.png",
+      "url": "https://sangour.tn/product/techwood-presse-agrumes-1l-40w/"
+    },
+    {
       "title": "TRISTAR BATTEUR BLANC 200W",
       "category": "Preparation Culinaire",
       "old_price": 100.0,
@@ -7517,16 +7426,6 @@
       "url": "https://sangour.tn/product/le-petit-marseillais-gel-douche-mineraux-et-bois-de-cedre-250ml/"
     },
     {
-      "title": "LE PETIT MARSEILLAIS GEL DOUCHE 250ML NOIX DE COCO",
-      "category": "Gel Douche",
-      "old_price": 7.98,
-      "new_price": 6.8,
-      "discount_pct": 14.8,
-      "savings": 1.18,
-      "image": "https://sangour.tn/wp-content/uploads/2021/06/LE-PETIT-MARSEILLAIS-GEL-DOUCHE-250ML-NOIX-DE-COCO-600x600.png",
-      "url": "https://sangour.tn/product/le-petit-marseillais-gel-douche-ptit-bonheurs-coconing-250ml/"
-    },
-    {
       "title": "LE PETIT MARSEILLAIS GEL DOUCHE 250ML PECHE BLANCHE NECTARINE",
       "category": "Gel Douche",
       "old_price": 7.98,
@@ -7555,16 +7454,6 @@
       "savings": 1.18,
       "image": "https://sangour.tn/wp-content/uploads/2024/10/LE-PETIT-MARSEILLAIS-GEL-DOUCHE-250ML-PIN-MARITIME-ET-EUCALYPTUS-600x600.png",
       "url": "https://sangour.tn/product/le-petit-marseillais-gel-douche-250ml-pin-maritime-et-eucalyptus/"
-    },
-    {
-      "title": "WINOX COUTEAUX DE TABLE 2PCS CHICHKHANE",
-      "category": "Outils Ustensiles Et Couverts",
-      "old_price": 26.98,
-      "new_price": 22.98,
-      "discount_pct": 14.8,
-      "savings": 4.0,
-      "image": "https://sangour.tn/wp-content/uploads/2023/01/WINOX-COUTEAUX-DE-TABLE-2PCS-CHICHKHANE.png",
-      "url": "https://sangour.tn/product/winox-couteaux-de-table-2pcs-chichkhane/"
     },
     {
       "title": "TITANIA POLISSOIRE REF1460B",
@@ -7667,16 +7556,6 @@
       "url": "https://sangour.tn/product/galaxy-body-mist-250ml-avalanche/"
     },
     {
-      "title": "GALAXY BODY MIST 250ML BLOOMING",
-      "category": "Parfums Femme",
-      "old_price": 13.78,
-      "new_price": 11.78,
-      "discount_pct": 14.5,
-      "savings": 2.0,
-      "image": "https://sangour.tn/wp-content/uploads/2026/01/GALAXY-BODY-MIST-250ML-BLOOMING-600x600.png",
-      "url": "https://sangour.tn/product/galaxy-body-mist-250ml-blooming/"
-    },
-    {
       "title": "GALAXY BODY MIST 250ML BLUE",
       "category": "Parfums Homme",
       "old_price": 13.78,
@@ -7695,26 +7574,6 @@
       "savings": 2.0,
       "image": "https://sangour.tn/wp-content/uploads/2026/01/GALAXY-BODY-MIST-250ML-FANTASIA-600x600.png",
       "url": "https://sangour.tn/product/galaxy-body-mist-250ml-fantasia/"
-    },
-    {
-      "title": "GALAXY BODY MIST 250ML GOSSIP",
-      "category": "Parfums Femme",
-      "old_price": 13.78,
-      "new_price": 11.78,
-      "discount_pct": 14.5,
-      "savings": 2.0,
-      "image": "https://sangour.tn/wp-content/uploads/2026/01/GALAXY-BODY-MIST-250ML-GOSSIP-600x600.png",
-      "url": "https://sangour.tn/product/galaxy-body-mist-250ml-gossip/"
-    },
-    {
-      "title": "GALAXY BODY MIST 250ML MAUGHTY GIRL",
-      "category": "Parfums Femme",
-      "old_price": 13.78,
-      "new_price": 11.78,
-      "discount_pct": 14.5,
-      "savings": 2.0,
-      "image": "https://sangour.tn/wp-content/uploads/2026/01/GALAXY-BODY-MIST-250ML-MAUGHTY-GIRL-600x600.png",
-      "url": "https://sangour.tn/product/galaxy-body-mist-250ml-maughty-girl/"
     },
     {
       "title": "GALAXY BODY MIST 250ML MIDNIGHT",
@@ -8758,7 +8617,7 @@
     },
     {
       "title": "TECHWOOD BLENDER BOL PLASTIQUE 500W NOIR",
-      "category": "Electromenager",
+      "category": "Preparation Culinaire",
       "old_price": 145.0,
       "new_price": 125.0,
       "discount_pct": 13.8,
@@ -9127,16 +8986,6 @@
       "url": "https://sangour.tn/product/le-petit-olivier-shampoing-250ml-anti-pelliculaire-lemon-2/"
     },
     {
-      "title": "LE PETIT MARSEILLAIS SHAMPOING 250ML EQUILIBRANT PURIFIANT",
-      "category": "Shampoing",
-      "old_price": 8.98,
-      "new_price": 7.78,
-      "discount_pct": 13.4,
-      "savings": 1.2,
-      "image": "https://sangour.tn/wp-content/uploads/2022/01/LE-PETIT-MARSEILLAIS-SHAMPOING-250ML-EQUILIBRANT-PURIFIANT-600x600.png",
-      "url": "https://sangour.tn/product/le-petit-marseillais-shampoing-infusion-purete-250ml/"
-    },
-    {
       "title": "LE PETIT MARSEILLAIS SHAMPOING 250ML INFUSION ANTIPELLICULAIRE",
       "category": "Shampoing",
       "old_price": 8.98,
@@ -9185,16 +9034,6 @@
       "savings": 1.2,
       "image": "https://sangour.tn/wp-content/uploads/2025/10/LE-PETIT-MARSEILLAIS-SHAMPOING-250ML-SUBLIME-COULEUR-600x600.png",
       "url": "https://sangour.tn/product/le-petit-marseillais-shampoing-250ml-sublime-couleur/"
-    },
-    {
-      "title": "O CLAIR SAVON LIQUIDE 500ML ANANAS",
-      "category": "Savon Liquide",
-      "old_price": 2.98,
-      "new_price": 2.58,
-      "discount_pct": 13.4,
-      "savings": 0.4,
-      "image": "https://sangour.tn/wp-content/uploads/2021/08/O-CLAIR-SAVON-LIQUIDE-ANANAS-500ML-600x600.png",
-      "url": "https://sangour.tn/product/o-clair-savon-liquide-ananas-500ml/"
     },
     {
       "title": "O CLAIR SAVON LIQUIDE 500ML CITRON",
@@ -9325,6 +9164,16 @@
       "savings": 4.0,
       "image": "https://sangour.tn/wp-content/uploads/2025/07/ARIEL-CAPSULES-19-LAVAGES-ORIGINAL-3IN1-600x600.png",
       "url": "https://sangour.tn/product/ariel-capsules-19-lavages-original-3in1/"
+    },
+    {
+      "title": "FOUET INOX MM",
+      "category": "Outils Ustensiles Et Couverts",
+      "old_price": 9.98,
+      "new_price": 8.65,
+      "discount_pct": 13.3,
+      "savings": 1.33,
+      "image": "https://sangour.tn/wp-content/uploads/2025/03/FOUET-INOX-MM-600x600.png",
+      "url": "https://sangour.tn/product/fouet-inox-mm/"
     },
     {
       "title": "PORTE SERVIETTE INOX SH229-37",
@@ -9477,16 +9326,6 @@
       "url": "https://sangour.tn/product/corbeille-rotin-rectangulaire-gm-2/"
     },
     {
-      "title": "TECHWOOD BOUILLOIRE INOX 1.8L SANS FIL TBI-1827",
-      "category": "Bouilloire",
-      "old_price": 115.0,
-      "new_price": 99.98,
-      "discount_pct": 13.1,
-      "savings": 15.02,
-      "image": "https://sangour.tn/wp-content/uploads/2024/03/TECHWOOD-BOUILLOIRE-INOX-1.8L-SANS-FIL-TBI-1827-600x600.png",
-      "url": "https://sangour.tn/product/techwood-bouilloire-inox-1-8l-sans-fil-tbi-1827/"
-    },
-    {
       "title": "TITANIA CISEAUX POUR BEBES REF1050/14",
       "category": "Lime Coupe Ongles Ciseaux",
       "old_price": 22.98,
@@ -9515,16 +9354,6 @@
       "savings": 0.6,
       "image": "https://sangour.tn/wp-content/uploads/2021/08/GONDOL-PORTE-A-HUILE-ET-VINAIGRE-1000ML-600x600.png",
       "url": "https://sangour.tn/product/gondol-porte-a-huile-et-vinaigre-1000ml/"
-    },
-    {
-      "title": "WINOX CUILLERES A THE 6PCS CHICHKHANE",
-      "category": "Outils Ustensiles Et Couverts",
-      "old_price": 26.98,
-      "new_price": 23.45,
-      "discount_pct": 13.1,
-      "savings": 3.53,
-      "image": "https://sangour.tn/wp-content/uploads/2022/12/CUILLERES-A-THE-6PCS-WINOX-CHICHKHANE-600x600.png",
-      "url": "https://sangour.tn/product/cuilleres-a-the-6pcs-winox-chichkhane/"
     },
     {
       "title": "WINOX FAITOUT D20CM DIAMOND",
@@ -9905,16 +9734,6 @@
       "savings": 59.0,
       "image": "https://sangour.tn/wp-content/uploads/2024/10/RUSSELL-HOBBS-MULTI-RACLETTE-3IN1-1400W-REF26280-56-600x600.png",
       "url": "https://sangour.tn/product/russell-hobbs-multi-raclette-3in1-1400w-ref26280-56/"
-    },
-    {
-      "title": "QUIZ GLOSS JUICY LIP OIL TRANSPARENT",
-      "category": "Gloss",
-      "old_price": 14.28,
-      "new_price": 12.48,
-      "discount_pct": 12.6,
-      "savings": 1.8,
-      "image": "https://sangour.tn/wp-content/uploads/2024/06/QUIZ-GLOSS-JUICY-LIP-OIL-TRANSPARENT-600x600.png",
-      "url": "https://sangour.tn/product/quiz-gloss-juicy-lip-oil-transparent/"
     },
     {
       "title": "NIVEA GEL DOUCHE 250ML ACTIVE CLEAN",
@@ -10517,16 +10336,6 @@
       "url": "https://sangour.tn/product/tapis-salle-de-bain-90x42cm/"
     },
     {
-      "title": "JOIA CREME DE NUIT 50ML ACIDE HYALURONIQUE ANTI AGE",
-      "category": "Soin Visage",
-      "old_price": 32.98,
-      "new_price": 28.98,
-      "discount_pct": 12.1,
-      "savings": 4.0,
-      "image": "https://sangour.tn/wp-content/uploads/2024/10/JOIA-CREME-DE-NUIT-50ML-ACIDE-HYALURONIQUE-ANTI-AGE-600x600.png",
-      "url": "https://sangour.tn/product/joia-creme-de-nuit-50ml-acide-hyaluronique-anti-age/"
-    },
-    {
       "title": "TITANIA CISEAUX POUR BEBE POGNEE PLASTIQUE",
       "category": "Lime Coupe Ongles Ciseaux",
       "old_price": 16.48,
@@ -10545,6 +10354,16 @@
       "savings": 2.0,
       "image": "https://sangour.tn/wp-content/uploads/2021/06/TITANIA-COUPE-A-ONGLES-INOX-6CM-REF1090-52B-600x600.png",
       "url": "https://sangour.tn/product/titania-coupe-a-ongles-inox-6cm-ref1090-52b/"
+    },
+    {
+      "title": "JOIA CREME DE NUIT 50ML ACIDE HYALURONIQUE ANTI AGE",
+      "category": "Soin Visage",
+      "old_price": 32.98,
+      "new_price": 28.98,
+      "discount_pct": 12.1,
+      "savings": 4.0,
+      "image": "https://sangour.tn/wp-content/uploads/2024/10/JOIA-CREME-DE-NUIT-50ML-ACIDE-HYALURONIQUE-ANTI-AGE-600x600.png",
+      "url": "https://sangour.tn/product/joia-creme-de-nuit-50ml-acide-hyaluronique-anti-age/"
     },
     {
       "title": "GILLETTE LAMES MACH3 2PCS",
@@ -10585,16 +10404,6 @@
       "savings": 1.33,
       "image": "https://sangour.tn/wp-content/uploads/2025/03/FOUET-INOX-GM-600x600.png",
       "url": "https://sangour.tn/product/fouet-inox-gm/"
-    },
-    {
-      "title": "WINOX FOURCHETTES A FRUIT 3PCS CHICHKHANE",
-      "category": "Outils Ustensiles Et Couverts",
-      "old_price": 16.48,
-      "new_price": 14.48,
-      "discount_pct": 12.1,
-      "savings": 2.0,
-      "image": "https://sangour.tn/wp-content/uploads/2022/12/FOURCHETTES-A-FRUIT-3PCS-WINOX-CHICHKHANE-600x600.png",
-      "url": "https://sangour.tn/product/fourchettes-a-fruit-3pcs-winox-chichkhane/"
     },
     {
       "title": "TAPIS SALLE DE BAIN 67X37CM",
@@ -10947,16 +10756,6 @@
       "url": "https://sangour.tn/product/gillette-lames-mach3-4pcs-2/"
     },
     {
-      "title": "INEBRYA CREME DEFINITION BOUCLES ROLL UP STYLE IN 200ML",
-      "category": "Soins Et Defrisage",
-      "old_price": 16.98,
-      "new_price": 14.98,
-      "discount_pct": 11.8,
-      "savings": 2.0,
-      "image": "https://sangour.tn/wp-content/uploads/2022/09/INEBRYA-CREME-DEFINITION-BOUCLES-ROLL-UP-STYLE-IN-200ML-600x600.png",
-      "url": "https://sangour.tn/product/inebrya-creme-definition-boucles-roll-up-style-in-200ml/"
-    },
-    {
       "title": "TITANIA BROSSE KIDS SMILE 1330",
       "category": "Shampoing Gel Douche Et Brosse",
       "old_price": 16.98,
@@ -10965,6 +10764,16 @@
       "savings": 2.0,
       "image": "https://sangour.tn/wp-content/uploads/2024/07/TITANIA-BROSSE-KIDS-SMILE-1330-2-600x600.png",
       "url": "https://sangour.tn/product/titania-brosse-kids-smile-1330/"
+    },
+    {
+      "title": "INEBRYA CREME DEFINITION BOUCLES ROLL UP STYLE IN 200ML",
+      "category": "Soins Et Defrisage",
+      "old_price": 16.98,
+      "new_price": 14.98,
+      "discount_pct": 11.8,
+      "savings": 2.0,
+      "image": "https://sangour.tn/wp-content/uploads/2022/09/INEBRYA-CREME-DEFINITION-BOUCLES-ROLL-UP-STYLE-IN-200ML-600x600.png",
+      "url": "https://sangour.tn/product/inebrya-creme-definition-boucles-roll-up-style-in-200ml/"
     },
     {
       "title": "LATTAFA EAU DE PARFUM 100ML EMAAN",
@@ -11127,16 +10936,6 @@
       "url": "https://sangour.tn/product/panier-a-pain-rectangulaire-sh25-83/"
     },
     {
-      "title": "PANIER A PAIN RECTANGULAIRE SH25-84",
-      "category": "Art De La Table",
-      "old_price": 9.98,
-      "new_price": 8.8,
-      "discount_pct": 11.8,
-      "savings": 1.18,
-      "image": "https://sangour.tn/wp-content/uploads/2025/03/PANIER-A-PAIN-RECTANGULAIRE-SH25-84-600x600.png",
-      "url": "https://sangour.tn/product/panier-a-pain-rectangulaire-sh25-84/"
-    },
-    {
       "title": "PANIER A PAIN ROND SH25-87",
       "category": "Art De La Table",
       "old_price": 9.98,
@@ -11255,6 +11054,16 @@
       "savings": 2.33,
       "image": "https://sangour.tn/wp-content/uploads/2025/11/PLATEAU-DE-PRESENTATION-EN-BOIS-GM-600x600.png",
       "url": "https://sangour.tn/product/plateau-de-presentation-en-bois-gm/"
+    },
+    {
+      "title": "WINOX CASSEROLE D18CM DIAMOND",
+      "category": "Oxydant Et Poudre Meche",
+      "old_price": 43.0,
+      "new_price": 38.0,
+      "discount_pct": 11.6,
+      "savings": 5.0,
+      "image": "https://sangour.tn/wp-content/uploads/woocommerce-placeholder-600x600.png",
+      "url": "https://sangour.tn/product/pap-star-bougie-blanc-100pcs/"
     },
     {
       "title": "FRESHDAYS PROTEGE SLIP NORMAL 24PCS",
@@ -11638,7 +11447,7 @@
     },
     {
       "title": "RUSSELL HOBBS BLENDER EXPLORE 500W REF22250-56",
-      "category": "Electromenager",
+      "category": "Appareils",
       "old_price": 180.0,
       "new_price": 159.98,
       "discount_pct": 11.1,
@@ -12097,6 +11906,16 @@
       "url": "https://sangour.tn/product/emper-eau-de-parfum-100ml-malikat-al-arab/"
     },
     {
+      "title": "PACK GAMME KERATIN THERAPY HOME CARE",
+      "category": "Shampoing Specifique",
+      "old_price": 104.44,
+      "new_price": 92.94,
+      "discount_pct": 11.0,
+      "savings": 11.5,
+      "image": "https://sangour.tn/wp-content/uploads/2024/11/PACK-GAMME-KERATIN-THERAPY-HOME-CARE-2-600x600.png",
+      "url": "https://sangour.tn/product/pack-gamme-keratin-therapy-home-care/"
+    },
+    {
       "title": "FACKELMANN PASSOIRE ARAIGNEE NIROSTA 12CM",
       "category": "Outils Ustensiles Et Couverts",
       "old_price": 19.98,
@@ -12537,6 +12356,16 @@
       "url": "https://sangour.tn/product/russell-hobbs-toaster-inspire-noir-1050w-ref24371-56/"
     },
     {
+      "title": "AA TECHWOOD BAIN DE PIEDS TBP-1208",
+      "category": "Outils Professionnel",
+      "old_price": 125.0,
+      "new_price": 112.0,
+      "discount_pct": 10.4,
+      "savings": 13.0,
+      "image": "https://sangour.tn/wp-content/uploads/2024/04/TECHWOOD-BAIN-DE-PIEDS-600x600.png",
+      "url": "https://sangour.tn/product/techwood-bain-de-pieds/"
+    },
+    {
       "title": "PILAU LAIT SOLAIRE KIDS SPF50+ 100ML",
       "category": "Ecran Solaire Et Huile De Branzage",
       "old_price": 28.98,
@@ -12827,6 +12656,16 @@
       "url": "https://sangour.tn/product/dr-beckmann-lingette-anti-decoleur-12pcs/"
     },
     {
+      "title": "CAMPING LAMP VEILLEUSE REF LY12",
+      "category": "Accessoires Jardin",
+      "old_price": 29.28,
+      "new_price": 26.28,
+      "discount_pct": 10.2,
+      "savings": 3.0,
+      "image": "https://sangour.tn/wp-content/uploads/2024/06/CAMPING-LAMP-VEILLEUSE-REF-LY12-2-600x600.png",
+      "url": "https://sangour.tn/product/camping-lamp-veilleuse-ref-ly12/"
+    },
+    {
       "title": "RUSSELL HOBBS TOASTER NOIR REF22601-56",
       "category": "Grill Viande Panini",
       "old_price": 169.0,
@@ -12947,16 +12786,6 @@
       "url": "https://sangour.tn/product/remington-rasoir-rechargeable-rotatif-r3600/"
     },
     {
-      "title": "RUSSELL HOBBS BLENDER DESIRE 1.5L 650W REF24720-56",
-      "category": "Electromenager",
-      "old_price": 289.0,
-      "new_price": 260.0,
-      "discount_pct": 10.0,
-      "savings": 29.0,
-      "image": "https://sangour.tn/wp-content/uploads/2024/09/RUSSELL-HOBBS-BLENDER-DESIRE-1.5L-650W-REF24720-56-600x600.png",
-      "url": "https://sangour.tn/product/russell-hobbs-blender-desire-1-5l-650w-ref24720-56/"
-    },
-    {
       "title": "TRISTAR PRESSE AGRUMES ELECTRIQUE INOX 20W",
       "category": "Cafe Et Petit Dejeuner",
       "old_price": 80.0,
@@ -13017,16 +12846,6 @@
       "url": "https://sangour.tn/product/lemon-beauty-etui-entille-2pcs/"
     },
     {
-      "title": "NOTE EYE BROW WAX",
-      "category": "Sourcils",
-      "old_price": 29.98,
-      "new_price": 26.98,
-      "discount_pct": 10.0,
-      "savings": 3.0,
-      "image": "https://sangour.tn/wp-content/uploads/2026/02/NOTE-EYE-BROW-WAX-600x600.png",
-      "url": "https://sangour.tn/product/note-eye-brow-wax/"
-    },
-    {
       "title": "NOTE EYELINER ULTRA BLACK N01",
       "category": "Crayon Eyeliner",
       "old_price": 19.98,
@@ -13065,16 +12884,6 @@
       "savings": 7.92,
       "image": "https://sangour.tn/wp-content/uploads/2025/12/PACK-LE-PETIT-OLIVIER-CLEANIC-TROUSSE-DE-MAQUILLAGE-OFFERTE-600x600.png",
       "url": "https://sangour.tn/product/pack-le-petit-olivier-cleanic-trousse-de-maquillage-offerte/"
-    },
-    {
-      "title": "ALWAYS PROTEGE SLIP LARGE EXTRA PROTECT 16PCS",
-      "category": "Protege Slip",
-      "old_price": 4.98,
-      "new_price": 4.48,
-      "discount_pct": 10.0,
-      "savings": 0.5,
-      "image": "https://sangour.tn/wp-content/uploads/2021/06/ALWAYS-PROTEGE-SLIP-LARGE-EXTRA-PROTECT-16PCS-600x600.png",
-      "url": "https://sangour.tn/product/always-protege-slip-large-extra-protect-16pcs/"
     },
     {
       "title": "ALWAYS PROTEGE SLIP LINERS CONFORT 20PCS",
@@ -13247,16 +13056,6 @@
       "url": "https://sangour.tn/product/zynia-gel-douche-1l-pink-trip-sublime/"
     },
     {
-      "title": "VIRIX BAUME APRES RASAGE 150ML MENTHOL",
-      "category": "Apres Rasage",
-      "old_price": 4.28,
-      "new_price": 3.85,
-      "discount_pct": 10.0,
-      "savings": 0.43,
-      "image": "https://sangour.tn/wp-content/uploads/2022/10/VIRIX-BAUME-APRES-RASAGE-150ML-MENTHOL-600x600.png",
-      "url": "https://sangour.tn/product/virix-baume-apres-rasage-150ml-menthol/"
-    },
-    {
       "title": "BOL HOGAR 3L",
       "category": "Utilitaires Cuisine",
       "old_price": 9.98,
@@ -13325,16 +13124,6 @@
       "savings": 2.0,
       "image": "https://sangour.tn/wp-content/uploads/2022/12/CUILLERES-DE-TABLE-3PCS-WINOX-ZEPHIR-600x600.png",
       "url": "https://sangour.tn/product/cuilleres-de-table-3pcs-winox-zephir/"
-    },
-    {
-      "title": "WINOX LOUCHE 1PC CHICHKHANE",
-      "category": "Outils Ustensiles Et Couverts",
-      "old_price": 29.98,
-      "new_price": 26.98,
-      "discount_pct": 10.0,
-      "savings": 3.0,
-      "image": "https://sangour.tn/wp-content/uploads/2022/12/WINOX-LOUCHE-CHICHKHANE-1PC-600x600.png",
-      "url": "https://sangour.tn/product/winox-louche-chichkhane-1pc/"
     },
     {
       "title": "REMINGTON BROSSE ROTATIVE BLOW DRY STTYLE AS7580",
@@ -13847,16 +13636,6 @@
       "url": "https://sangour.tn/product/ariel-liquide-regular-2-5kg/"
     },
     {
-      "title": "CAMPING LAMP VEILLEUSE REF LY12",
-      "category": "Accessoires Jardin",
-      "old_price": 29.28,
-      "new_price": 26.5,
-      "discount_pct": 9.5,
-      "savings": 2.78,
-      "image": "https://sangour.tn/wp-content/uploads/2024/06/CAMPING-LAMP-VEILLEUSE-REF-LY12-2-600x600.png",
-      "url": "https://sangour.tn/product/camping-lamp-veilleuse-ref-ly12/"
-    },
-    {
       "title": "WINOX BATTERIE 25PCS MAGMA",
       "category": "Poele Marmite Cocotte Et Moule",
       "old_price": 724.0,
@@ -13927,6 +13706,16 @@
       "url": "https://sangour.tn/product/apothica-serum-coreen-50ml/"
     },
     {
+      "title": "GILLETTE LAMES FUSION5 PROSHIELD 4PCS",
+      "category": "Rasoirs Lames Et Blaireaux",
+      "old_price": 96.98,
+      "new_price": 87.98,
+      "discount_pct": 9.3,
+      "savings": 9.0,
+      "image": "https://sangour.tn/wp-content/uploads/2021/06/GILLETTE-LAMES-FUSION5-PROSHIELD-4PCS-600x600.png",
+      "url": "https://sangour.tn/product/gillette-lames-fusion-proshield-chill-4pcs/"
+    },
+    {
       "title": "DEX GEL MACHINE 3L PARFUM DURABLE",
       "category": "Liquide Et Capsule",
       "old_price": 16.98,
@@ -13985,16 +13774,6 @@
       "savings": 2.2,
       "image": "https://sangour.tn/wp-content/uploads/2024/05/NEUTROGENA-EAU-MICELLAIRE-400ML-SKIN-DETOX-TRIPLE-ACTION-600x600.png",
       "url": "https://sangour.tn/product/neutrogena-eau-micellaire-400ml-skin-detox-triple-action/"
-    },
-    {
-      "title": "VIRIX LOT DEODORANT 200ML+GEL DOUCHE 250ML+CREME A RASER 100ML GRATUIT",
-      "category": "Deodorant",
-      "old_price": 14.98,
-      "new_price": 13.6,
-      "discount_pct": 9.2,
-      "savings": 1.38,
-      "image": "https://sangour.tn/wp-content/uploads/2025/06/VIRIX-LOT-DEODORANT-200MLGEL-DOUCHE-250MLCREME-A-RASER-100ML-GRATUIT-600x600.png",
-      "url": "https://sangour.tn/product/virix-lot-deodorant-200mlgel-douche-250mlcreme-a-raser-100ml-gratuit/"
     },
     {
       "title": "REMINGTON RASOIR SANS FIL F2002",
@@ -14237,26 +14016,6 @@
       "url": "https://sangour.tn/product/listerine-bain-de-bouche-500ml-soin-blancheur/"
     },
     {
-      "title": "DET LESSIVE MACHINE 2.5L+1L GRATUIT PROTECT",
-      "category": "Liquide Et Capsule",
-      "old_price": 21.98,
-      "new_price": 19.98,
-      "discount_pct": 9.1,
-      "savings": 2.0,
-      "image": "https://sangour.tn/wp-content/uploads/2024/07/DET-LESSIVE-MACHINE-2.5L1L-GRATUIT-PROTECT-600x600.png",
-      "url": "https://sangour.tn/product/det-lessive-machine-2-5l1l-gratuit-protect/"
-    },
-    {
-      "title": "WINOX COUTEAUX A FRUIT 2PCS CHICHKHANE",
-      "category": "Outils Ustensiles Et Couverts",
-      "old_price": 21.98,
-      "new_price": 19.98,
-      "discount_pct": 9.1,
-      "savings": 2.0,
-      "image": "https://sangour.tn/wp-content/uploads/2022/12/COUTEAUX-A-FRUIT-2PCS-WINOX-CHICHKHANE-600x600.png",
-      "url": "https://sangour.tn/product/couteaux-a-fruit-2pcs-winox-chichkhane/"
-    },
-    {
       "title": "EPONGE SPECIAL VEGETALE SBRIGO 2PCS",
       "category": "Tampons A Recurer Eponges Et Brosses A Vaisselles",
       "old_price": 4.78,
@@ -14327,16 +14086,6 @@
       "url": "https://sangour.tn/product/winox-crepiere-serie-granite-d26/"
     },
     {
-      "title": "WINOX FOURCHETTES A SERVIR 1PC CHICHKHANE",
-      "category": "Outils Ustensiles Et Couverts",
-      "old_price": 10.98,
-      "new_price": 10.0,
-      "discount_pct": 8.9,
-      "savings": 0.98,
-      "image": "https://sangour.tn/wp-content/uploads/2022/12/FOURCHETTES-A-SERVIR-WINOX-CHICHKHANE-600x600.png",
-      "url": "https://sangour.tn/product/fourchettes-a-servir-winox-chichkhane/"
-    },
-    {
       "title": "REMINGTON BROSSE ROTATIVE KERATIN PROTECT AS8810",
       "category": "Lisseurs Et Fer A Boucler",
       "old_price": 350.98,
@@ -14345,16 +14094,6 @@
       "savings": 30.98,
       "image": "https://sangour.tn/wp-content/uploads/2024/11/REMINGTON-BROSSE-ROTATIVE-KERATIN-PROTECT-AS8810-600x600.png",
       "url": "https://sangour.tn/product/remington-brosse-rotative-keratin-protect-as8810/"
-    },
-    {
-      "title": "REMINGTON LISSEUR SHEA SOFT S4740",
-      "category": "Lisseurs Et Fer A Boucler",
-      "old_price": 191.98,
-      "new_price": 175.0,
-      "discount_pct": 8.8,
-      "savings": 16.98,
-      "image": "https://sangour.tn/wp-content/uploads/2025/03/REMINGTON-LISSEUR-SHEA-SOFT-S4740-600x600.png",
-      "url": "https://sangour.tn/product/remington-lisseur-shea-soft-s4740/"
     },
     {
       "title": "RUSSELL HOBBS CAFETIERE INSPIRE WHITE RH 1.25L 1000W REF24390-56",
@@ -14507,16 +14246,6 @@
       "url": "https://sangour.tn/product/astus-brume-solaire-spf50-150ml/"
     },
     {
-      "title": "L OREAL MAGIC RETOUCH BLOND 75ML",
-      "category": "Special Maintien Teinture",
-      "old_price": 22.98,
-      "new_price": 20.98,
-      "discount_pct": 8.7,
-      "savings": 2.0,
-      "image": "https://sangour.tn/wp-content/uploads/2021/06/LOREAL-MAGIC-RETOUCH-LE-BLOND-75ML-600x600.png",
-      "url": "https://sangour.tn/product/loreal-magic-retouch-le-blond-75ml/"
-    },
-    {
       "title": "L OREAL MAGIC RETOUCH BLOND FONCE 75ML",
       "category": "Special Maintien Teinture",
       "old_price": 22.98,
@@ -14615,16 +14344,6 @@
       "savings": 2.0,
       "image": "https://sangour.tn/wp-content/uploads/2023/09/AIR-VAL-SHAMPOING-ET-GEL-DOUCHE-ENFANT-400ML-MINIONS-600x600.png",
       "url": "https://sangour.tn/product/air-val-shampoing-et-gel-douche-enfant-400ml-minions/"
-    },
-    {
-      "title": "GELCELINE GEL DOUCHE LOT DE 2PCS 400ML+200ML COCONUT PARTY",
-      "category": "Gel Douche",
-      "old_price": 6.88,
-      "new_price": 6.28,
-      "discount_pct": 8.7,
-      "savings": 0.6,
-      "image": "https://sangour.tn/wp-content/uploads/2024/06/GELCELINE-GEL-DOUCHE-LOT-DE-2PCS-400ML200ML-COCONUT-PARTY-600x600.png",
-      "url": "https://sangour.tn/product/gelceline-gel-douche-lot-de-2pcs-400ml200ml-coconut-party/"
     },
     {
       "title": "GELCELINE GEL DOUCHE LOT DE 2PCS 400ML+200ML MILK AND SILK",
@@ -14847,6 +14566,16 @@
       "url": "https://sangour.tn/product/pack-pilau-lait-solaire-family-200ml-kids-200ml-ecran-cheveux-fouta-offerte/"
     },
     {
+      "title": "DEX GEL MACHINE 5L PARFUM DURABLE",
+      "category": "Liquide Et Capsule",
+      "old_price": 22.98,
+      "new_price": 21.0,
+      "discount_pct": 8.6,
+      "savings": 1.98,
+      "image": "https://sangour.tn/wp-content/uploads/2024/07/DEX-GEL-MACHINE-5L-PARFUM-DURABLE-600x600.png",
+      "url": "https://sangour.tn/product/dex-gel-machine-5l-parfum-durable/"
+    },
+    {
       "title": "CALZANETTO APPLICATEUR 75ML MARON",
       "category": "Entretien Chaussures Et Soin Du Cuire",
       "old_price": 6.18,
@@ -14875,16 +14604,6 @@
       "savings": 0.53,
       "image": "https://sangour.tn/wp-content/uploads/2025/03/CALZANETTO-APPLICATEUR-75ML-NOIR-600x600.png",
       "url": "https://sangour.tn/product/calzanetto-applicateur-75ml-noir/"
-    },
-    {
-      "title": "COUTEAUX A FROMAGE 3PCS",
-      "category": "Outils Ustensiles Et Couverts",
-      "old_price": 34.98,
-      "new_price": 31.98,
-      "discount_pct": 8.6,
-      "savings": 3.0,
-      "image": "https://sangour.tn/wp-content/uploads/2025/12/COUTEAUX-A-FROMAGE-3PCS-600x600.png",
-      "url": "https://sangour.tn/product/couteaux-a-fromage-3pcs/"
     },
     {
       "title": "WINOX FOURCHETTES A FRUIT 6PCS AMBRE",
@@ -15357,16 +15076,6 @@
       "url": "https://sangour.tn/product/poele-presentation-inox-sh229-17/"
     },
     {
-      "title": "WINOX CUILLERES A CAFE 6PCS CHICHKHANE",
-      "category": "Outils Ustensiles Et Couverts",
-      "old_price": 14.78,
-      "new_price": 13.58,
-      "discount_pct": 8.1,
-      "savings": 1.2,
-      "image": "https://sangour.tn/wp-content/uploads/2022/12/CUILLERES-A-CAFE-6PCS-WINOX-CHICHKHANE-600x600.png",
-      "url": "https://sangour.tn/product/cuilleres-a-cafe-6pcs-winox-chichkhane/"
-    },
-    {
       "title": "ASTUS COFFRET FAMILIAL 4PCS+ SAC GRATUIT",
       "category": "Ecran Solaire Et Huile De Branzage",
       "old_price": 74.98,
@@ -15577,16 +15286,6 @@
       "url": "https://sangour.tn/product/narta-rollon-hom-protection5-50ml/"
     },
     {
-      "title": "WINOX COUTEAUX A STEAK 2PCS CHICHKHANE",
-      "category": "Outils Ustensiles Et Couverts",
-      "old_price": 24.48,
-      "new_price": 22.58,
-      "discount_pct": 7.8,
-      "savings": 1.9,
-      "image": "https://sangour.tn/wp-content/uploads/2022/12/COUTEAUX-A-STEAK-2PCS-WINOX-CHICHKHANE-600x600.png",
-      "url": "https://sangour.tn/product/couteaux-a-steak-2pcs-winox-chichkhane/"
-    },
-    {
       "title": "NOTE MASCARA FIRST CLASS VOLUME AND LENGHT",
       "category": "Mascara",
       "old_price": 25.98,
@@ -15647,6 +15346,16 @@
       "url": "https://sangour.tn/product/note-lip-oil-n60-mocha-kiss/"
     },
     {
+      "title": "PALMOLIVE SHAMPOING 380ML ANTI CHUTE ET ANTI PELLICULAIRE",
+      "category": "Shampoing",
+      "old_price": 5.25,
+      "new_price": 4.85,
+      "discount_pct": 7.6,
+      "savings": 0.4,
+      "image": "https://sangour.tn/wp-content/uploads/2021/11/PALMOLIVE-SHAMPOING-380ML-ANTI-CHUTE-ET-ANTI-PELLICULAIRE-1-600x600.png",
+      "url": "https://sangour.tn/product/palmolive-shampoing-anti-pelliculaire-380ml/"
+    },
+    {
       "title": "PALMOLIVE SHAMPOING 380ML ANTI PELLICULAIRE ET ANTI CHUTE",
       "category": "Shampoing",
       "old_price": 5.25,
@@ -15655,6 +15364,16 @@
       "savings": 0.4,
       "image": "https://sangour.tn/wp-content/uploads/2021/11/PALMOLIVE-SHAMPOING-380ML-ANTI-PELLICULAIRE-ET-ANTI-CHUTE-600x600.png",
       "url": "https://sangour.tn/product/palmolive-shampoing-anti-pelliculaire-menthe-380ml/"
+    },
+    {
+      "title": "PALMOLIVE SHAMPOING 380ML CONTROLE BOUCLES",
+      "category": "Shampoing",
+      "old_price": 5.25,
+      "new_price": 4.85,
+      "discount_pct": 7.6,
+      "savings": 0.4,
+      "image": "https://sangour.tn/wp-content/uploads/2023/01/PALMOLIVE-SHAMPOING-380ML-CONTROLE-BOUCLES-600x600.png",
+      "url": "https://sangour.tn/product/palmolive-shampoing-380ml-aloe-vera/"
     },
     {
       "title": "PALMOLIVE SHAMPOING 380ML ECLAT DE COULEUR",
@@ -15745,16 +15464,6 @@
       "savings": 15.0,
       "image": "https://sangour.tn/wp-content/uploads/2024/10/RUSSELL-HOBBS-MOULIN-A-CAFE-REGLABLE-140W-REF23120-56-600x600.png",
       "url": "https://sangour.tn/product/russell-hobbs-moulin-a-cafe-reglable-140w-ref23120-56/"
-    },
-    {
-      "title": "DOCTEUR ECRAN INVISIBLE SPF 50+ 50ML PEAUX SECHES",
-      "category": "Ecran Solaire Et Huile De Branzage",
-      "old_price": 33.48,
-      "new_price": 30.98,
-      "discount_pct": 7.5,
-      "savings": 2.5,
-      "image": "https://sangour.tn/wp-content/uploads/2024/06/DOCTEUR-ECRAN-INVISIBLE-SPF-50-50ML-PEAUX-SECHES-600x600.png",
-      "url": "https://sangour.tn/product/docteur-ecran-invisible-spf-50-50ml-peaux-seches/"
     },
     {
       "title": "PACK PILAU ECRAN VISAGE INVISIBLE +ECRAN CHEVEUX +HUILE BRONZANTE +TROUSSE OFFERT",
@@ -15905,16 +15614,6 @@
       "savings": 4.3,
       "image": "https://sangour.tn/wp-content/uploads/2025/03/REVLON-CREME-230ML-CHEVEUX-BOUCLES-600x600.png",
       "url": "https://sangour.tn/product/revlon-creme-230ml-cheveux-boucles/"
-    },
-    {
-      "title": "TITANIA PINCEAU A POUDRE REF 2913",
-      "category": "Pinceaux Applicateurs",
-      "old_price": 22.6,
-      "new_price": 20.98,
-      "discount_pct": 7.2,
-      "savings": 1.62,
-      "image": "https://sangour.tn/wp-content/uploads/2021/06/4008576373432-600x600.png",
-      "url": "https://sangour.tn/product/titania-pinceau-a-poudre-ref-2913/"
     },
     {
       "title": "VITABROSSE BROSSE PNEUMATIQUE REF507",
@@ -16535,6 +16234,16 @@
       "savings": 26.0,
       "image": "https://sangour.tn/wp-content/uploads/2025/02/TECHWOOD-AIR-FRYER-NOIR-8L-1700W-600x600.png",
       "url": "https://sangour.tn/product/techwood-air-fryer-noir-8l-1700w/"
+    },
+    {
+      "title": "PACK NARTA DEODORANT 200ML LOT DE 2 +ROLL ON 50ML +TROUSSE GRATUIT",
+      "category": "Roll On Soins Du Corps Homme",
+      "old_price": 40.98,
+      "new_price": 38.48,
+      "discount_pct": 6.1,
+      "savings": 2.5,
+      "image": "https://sangour.tn/wp-content/uploads/2026/04/PACK-NARTA-DEODORANT-200ML-LOT-DE-2-ROLL-ON-50ML-TROUSSE-GRATUIT-600x600.png",
+      "url": "https://sangour.tn/product/pack-narta-deodorant-200ml-lot-de-2-roll-on-50ml-trousse-gratuit/"
     },
     {
       "title": "VERONA COFFRET EAU DE PARFUM 100ML+DEODORANT 200ML",
